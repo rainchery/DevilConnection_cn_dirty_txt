@@ -11,6 +11,9 @@ TYRANO.kag.dc = {
 }
 
 // エピローグを通っていれば追加する
-if (TYRANO.kag.variable.sf.ngScene.includes('debi')) {
+if (
+  TYRANO.kag.variable.sf.ngScene.includes('debi') &&
+  !TYRANO.kag.variable.sf.ngScene.includes('extra')
+) {
   TYRANO.kag.variable.sf.ngScene = [...TYRANO.kag.variable.sf.ngScene, 'extra']
 }
