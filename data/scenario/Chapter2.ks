@@ -341,7 +341,7 @@
 [tb_start_text mode=1 ]
 #德比伦
 不过这只已经被吹废了，现在就只是个普通的笛子而已。[r]
-只能发出「[font color=0xEC6FC5 bold=true]芬～[resetfont]」这样奇怪的声音。[p]
+只能发出「[font color=0xEC6FC5 bold=true][ruby text="フェ"]芬～[resetfont]」这样奇怪的声音。[p]
 [_tb_end_text]
 
 [free name="笛"  layer=0 time="500"  wait="false"]

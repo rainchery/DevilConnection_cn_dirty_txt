@@ -1595,7 +1595,7 @@ f.finished = [...f.finished, f.chara.name];
 [tb_autosave  title="b"  ]
 [tb_start_text mode=1 ]
 #彼得
-[font face="kowai"][delay speed=150]铃(Bel)……，铃(贝尔)…………（备注:双关）[resetdelay][resetfont][p]
+[font face="kowai"][delay speed=150][ruby text="ベ"]铃[ruby text="ル"]……，[ruby text="ベ"]铃[ruby text="ル"]……[resetdelay][resetfont][p]
 
 
 
@@ -1615,7 +1615,7 @@ f.finished = [...f.finished, f.chara.name];
 [tb_autosave  title="b"  ]
 [tb_start_text mode=1 ]
 #彼得
-[font face="kowai"][delay speed=150]贝尔……，贝尔…………[resetdelay][resetfont][p]
+[font face="kowai"][delay speed=150][ruby text="ベ"]贝[ruby text="ル"]尔……，[ruby text="ベ"]贝[ruby text="ル"]尔…………[resetdelay][resetfont][p]
 
 
 

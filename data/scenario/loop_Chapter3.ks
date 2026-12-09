@@ -1214,7 +1214,7 @@
 [chara_mod  name="プレイヤー"  time="80"  cross="false"  storage="chara/2/te.png"  ]
 [tb_start_text mode=1 ]
 #德比伦
-啊对了，那面[font color=0xEC6FC5 bold=true]格子旗[resetfont]是给你的。[wait time=300][r]
+啊对了，那面[font color=0xEC6FC5 bold=true][ruby text="ゴール"]格子旗[resetfont]是给你的。[wait time=300][r]
 和魔笛一样，都是在那附近捡到的。[p]
 [_tb_end_text]
 

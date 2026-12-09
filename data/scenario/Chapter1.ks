@@ -82,7 +82,7 @@
 
 [tb_start_text mode=1 ]
 #德比伦
-哦，是[font color=0xEC6FC5 bold=true]铃铛[resetfont][delay speed=100]……[resetdelay]啊，难道是玄关的那个坏掉了？[r]
+哦，是[font color=0xEC6FC5 bold=true][ruby text="bell"]铃[ruby text="ベル"]铛[resetfont][delay speed=100]……[resetdelay]啊，难道是玄关的那个坏掉了？[r]
 [l]嘛，就先丢到召唤间的桌上吧。[p]
 
 

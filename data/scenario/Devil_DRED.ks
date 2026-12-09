@@ -856,7 +856,7 @@ D・Red大人，除此之外，[r]
 
 [tb_start_text mode=1 ]
 #D・Red
-[quake_text][font size=50]何何何、何物！[r]且慢、那种地方……[resetfont][free_quake_text][wait time=300][p]
+[quake_text][font size=50]什什什、什么东西！[r]且慢、那种地方……[resetfont][free_quake_text][wait time=300][p]
 
 
 [_tb_end_text]

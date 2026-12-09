@@ -1008,8 +1008,8 @@ TYRANO.kag.ftag.startTag("jump",{target:"*hutanari"});
 [tb_eval  exp="f.HANYOU=0"  name="HANYOU"  cmd="="  op="t"  val="0"  val_2="undefined"  ]
 [tb_start_text mode=1 ]
 #德比伦
-[font size=43]什么，[wait time=200]德比伦！？[wait time=200][font size=28][if exp="f.debirun2 == 1"][r]
-哈？那居然是本大爷刚才的临时名字？土掉渣……[else]这破名字土到家了都！[wait time=300][r]
+[font size=43]什么,[wait time=200][ruby text="で"]德[ruby text="び"]比[ruby text="る"]伦[ruby text="ん"]！?[wait time=200][font size=28][if exp="f.debirun2 == 1"][r]
+哈？那居然是本大爷刚才的临时名字？土掉渣……[else]听着分明就是[ruby text="で"]D[ruby text="び"]e[ruby text="る"]vi[ruby text="de"]l[ruby text="biru"]加了个奇怪的[ruby text="んn"]尾音，这破名字土到家了都！[wait time=300][r]
 算了，就这样吧。[wait time=200][font size=20]可恶[delay speed=200]……[resetdelay]，不管怎么想都感觉太没品了。[endif][resetfont][p]
 [_tb_end_text]
 
