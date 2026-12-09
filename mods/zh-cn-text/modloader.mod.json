@@ -1,0 +1,29 @@
+{
+  "id": "zh-cn-text",
+  "name": "简体中文-文本补丁",
+  "author": [
+    "古今狐白日语社",
+	"rainchery",
+	"逍婉瑶"
+  ],
+  "description": "古今狐白日语社 《恶魔连结》 汉化补丁 v1.01 二次修改版, 基于新版 ModLoader 优化.\n用于替换游戏内原始文本资源的汉化模组, 提供完整的本地化文本支持.",
+  "version": "2026.12.09",
+  "update": {
+    "source": "github",
+    "repo": "rainchery/DevilConnection_cn_dirty_txt"
+  },
+  "depends": {
+    "devilconnection-modloader": ">=1.9.0",
+    "shared-md-alert": ">=1.3.0"
+  },
+  "injections": [
+    {
+      "name": "免责声明",
+      "path": "./assets/zh-cn-text/hook.js"
+    },
+    {
+      "name": "选项日志汉化",
+      "path": "./assets/zh-cn-text/glink-log-zh-cn.js"
+    }
+  ]
+}
